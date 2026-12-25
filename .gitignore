@@ -1,0 +1,7 @@
+/Stock list - Holds.html
+/rollback/
+/stock-app-server/.env
+/stock-app-server/data/
+/stock-app-server/*.sqlite
+/stock-app-server/*.sqlite-shm
+/stock-app-server/*.sqlite-wal
